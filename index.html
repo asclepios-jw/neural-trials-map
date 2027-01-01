@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>신경 인터페이스 임상시험 지도</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1 id="ttl"></h1><p id="sub"></p></header>
+<div id="tools"><div id="grp" role="group" aria-label="어떤 기기인가"></div>
+  <div class="row"><label for="use">목적</label><select id="use"></select><label for="st">상태</label><select id="st"><option value="">모두</option><option value="open">모집 중이거나 모집 전</option><option value="done">끝남</option><option value="stop">중단·취소·소식 끊김</option></select><label for="q">찾기</label><input id="q" type="search" placeholder="기관, 도시, 시험 이름(영어)"></div></div>
+<section id="mapbox"><svg id="map" role="group" aria-label="시험이 열리는 곳"></svg><div id="zoom" role="group" aria-label="볼 곳"><button type="button" data-z="0 20 1000 440">세계</button><button type="button" data-z="130 70 260 170">북미</button><button type="button" data-z="455 55 130 86">유럽</button><button type="button" data-z="730 78 150 100">동아시아</button></div></section>
+<main>
+  <section id="years"><h2>해마다 몇 건이 시작했나</h2><svg id="yr" role="img" aria-label="연도별 시작한 시험 수"></svg><p id="yt"></p></section>
+  <section id="pick" aria-live="polite"></section>
+  <section id="list"><h2 id="lh"></h2><ul id="ul"></ul><button type="button" id="more">더 보기</button></section>
+</main>
+<footer><h2>읽기 전에</h2><div><p>미국 국립보건원의 등록소 ClinicalTrials.gov에서 여덟 가지 검색어로 778건을 받아, 제목과 개입 내용을 읽고 341건을 골라 나누었습니다. 분류는 이 페이지에서 붙인 것이며 등록소의 분류가 아닙니다. 인공지능이 붙였고 사람이 다시 확인하지는 않았습니다.</p><p>인공와우, 통증만 줄이려는 신경 수술, 뇌 신호를 쓰지 않는 피부 전기자극은 뺐습니다. 다른 나라의 등록소에만 올라간 시험은 여기 없습니다.</p></div><div><p>인원은 시험이 끝나기 전에는 목표입니다. 시작일도 모집 전인 시험은 예정일입니다.</p><p>시험에 참여하려는 분은 이 지도가 아니라 등록 페이지와 담당 의료진에게 확인하십시오.</p><p id="when"></p></div></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
