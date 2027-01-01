@@ -9,7 +9,7 @@
 <body>
 <header><h1 id="ttl"></h1><p id="sub"></p></header>
 <div id="tools"><div id="grp" role="group" aria-label="어떤 기기인가"></div>
-  <div class="row"><label for="use">목적</label><select id="use"></select><label for="st">상태</label><select id="st"><option value="">모두</option><option value="open">모집 중이거나 모집 전</option><option value="done">끝남</option><option value="stop">중단·취소·소식 끊김</option></select><label for="ct">나라</label><select id="ct"></select><label for="q">찾기</label><input id="q" type="search" placeholder="기관, 도시, 시험 이름(영어)"></div></div>
+  <div class="row"><label for="use">목적</label><select id="use"></select><label for="st">상태</label><select id="st"><option value="">모두</option><option value="open">모집 중이거나 모집 전</option><option value="run">진행 중(모집 마감)</option><option value="done">끝남</option><option value="stop">중단·취소·소식 끊김</option></select><label for="ct">나라</label><select id="ct"></select><label for="q">찾기</label><input id="q" type="search" placeholder="기관, 도시, 시험 이름(영어)"></div></div>
 <section id="mapbox"><svg id="map" role="group" aria-label="시험이 열리는 곳"></svg><div id="zoom" role="group" aria-label="볼 곳"><button type="button" data-z="0 20 1000 440">세계</button><button type="button" data-z="130 70 260 170">북미</button><button type="button" data-z="455 55 130 86">유럽</button><button type="button" data-z="730 78 150 100">동아시아</button></div></section>
 <main>
   <section id="years"><h2>해마다 몇 건이 시작했나</h2><svg id="yr" role="img" aria-label="연도별 시작한 시험 수"></svg><p id="yt"></p></section>
